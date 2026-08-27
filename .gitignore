@@ -1,0 +1,33 @@
+# Temporary working files generated during analysis
+/tmp/
+
+# Microsoft Office lock files
+~$*
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node dependencies and caches
+node_modules/
+.npm/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and transient files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+
